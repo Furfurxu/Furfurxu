@@ -1,13 +1,13 @@
-# 👋 Furfurxu  
+# 👋 Klors 
 
 ## 👀 Interests  
 - AI fundamentals & applications  
-- Practical coding projects  
+- Embedded Dev Prj
 
 
 ## 🌱 Currently Learning  
-- C language (basics & logic)  
-- Python (scripts & basic libraries)  
+- C/C++ Py language
+- Hardware Dev
 
 
 ## 💞️ Looking to Collaborate  
