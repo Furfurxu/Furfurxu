@@ -15,7 +15,7 @@ Beginner-friendly projects/exercises. Let's learn together!
 
 
 ## 📫 Contact  
-Email: 1537224280@qq.com  
+Email: 3033917220ff@gmail.com
 
 
 *Work in progress — updating as I learn!* ✨
