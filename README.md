@@ -6,7 +6,7 @@
 <a href="https://github.com/Furfurxu"><img src="https://img.shields.io/badge/GitHub-Furfurxu-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:klors3314@gmail.com"><img src="https://img.shields.io/badge/Email-klors3314%40gmail.com-12261c?style=for-the-badge&logo=gmail&logoColor=c7ff43" alt="Email" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2600&pause=900&color=C7FF43&center=true&vCenter=true&width=640&lines=STM32+%2B+AD9959+DDS+frequency+generator;Digital+modulation+recognition+%2B+PySide6+GUI;Embedded+%C2%B7+Linux+%C2%B7+FPGA+%C2%B7+Computer+Vision" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2600&pause=900&color=65A30D&center=true&vCenter=true&width=640&lines=STM32+%2B+AD9959+DDS+frequency+generator;Digital+modulation+recognition+%2B+PySide6+GUI;Embedded+%C2%B7+Linux+%C2%B7+FPGA+%C2%B7+Computer+Vision" alt="Typing" />
 
 </div>
 
